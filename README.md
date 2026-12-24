@@ -24,7 +24,7 @@ Di **Ramadhan 2026**, saya ingin membangun ruang yang berbeda. Daripada membaca 
 
 ## 🗡️ Apa Maksud *"Heretic"* di Sini?
 
-Kata *heretic* di sini dipakai untuk melabeli diri sendiri: seseorang yang **membelot dan tersesat dari pikiran serta dogma masa lalunya sendiri**, mudah-mudahan tersesat ke jalan yang benar. Kalau memakai istilah klise, proses ini mungkin disebut "pencerahan", "hijrah", atau "kebijaksanaan". Tapi saya masih hidup dan bukan sebongkah mayat yang pantas dielu-elukan dengan kata-kata sakral yang sok bersih itu. Jadi, saya lebih memilih bersembunyi di balik kata *heretic*.
+Kata *heretic* di sini dipakai untuk melabeli diri sendiri: seseorang yang **membelot dan tersesat dari pikiran serta dogma masa lalunya sendiri**, mudah-mudahan tersesat ke jalan yang benar. Kalau memakai istilah klise, proses ini mungkin disebut "pencerahan", "hijrah", atau "kebijaksanaan". Tapi saya masih hidup dan bukan sebongkah mayat yang pantas dengan kata-kata sakral yang sok bersih itu. Jadi, saya lebih memilih bersembunyi di balik kata *heretic*.
 
 ---
 
